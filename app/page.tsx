@@ -127,6 +127,7 @@ export default async function HomePage() {
         <p>&copy; {new Date().getFullYear()} Tradeverse City. All rights reserved.</p>
         <div className="mt-2 flex justify-center gap-4">
           <Link href="/catalog" className="hover:text-foreground transition-colors">Catalog</Link>
+          <Link href="/contact" className="hover:text-foreground transition-colors">Contact</Link>
           <Link href="/auth/login" className="hover:text-foreground transition-colors">Sign In</Link>
           <Link href="/auth/signup" className="hover:text-foreground transition-colors">Sign Up</Link>
         </div>

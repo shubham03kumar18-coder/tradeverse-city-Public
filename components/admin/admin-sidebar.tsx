@@ -2,14 +2,14 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { LayoutDashboard, BookOpen, ShoppingBag, MessageSquare, ChevronLeft } from 'lucide-react'
-import { cn } from '@/lib/utils'
+import { LayoutDashboard, BookOpen, ShoppingBag, MessageSquare, ChevronLeft, Database } from 'lucide-react'
 
 const links = [
   { href: '/admin', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/admin/ebooks', label: 'Ebooks', icon: BookOpen },
   { href: '/admin/orders', label: 'Orders', icon: ShoppingBag },
   { href: '/admin/inquiries', label: 'Inquiries', icon: MessageSquare },
+  { href: '/admin/setup', label: 'DB Setup', icon: Database },
 ]
 
 export function AdminSidebar() {

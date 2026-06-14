@@ -30,6 +30,9 @@ export async function Navbar() {
           <Link href="/catalog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
             Catalog
           </Link>
+          <Link href="/contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            Contact
+          </Link>
           {user && (
             <Link href="/dashboard/my-library" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               My Library
